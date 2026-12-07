@@ -1,0 +1,6 @@
+.env
+node_modules
+__pycache__
+dist
+
+git remote set-url origin https://gitlab.domain-anda.com/username-atau-grup/stockwatch.git
